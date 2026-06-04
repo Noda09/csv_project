@@ -1,0 +1,6 @@
+CSV Row Count Report
+====================
+Generated: Thu Jun  4 12:48:00 WAT 2026
+
+./test1.csv: 3 rows
+./test2.csv: 4 rows
